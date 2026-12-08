@@ -1,20 +1,21 @@
-# 📢 오늘의 맞춤 관심 공고 (2026년 12월 07일)
+# 📢 오늘의 맞춤 관심 공고 (2026년 12월 08일)
 
 | 출처 | 제목 | 링크 | 마감/등록일 |
 | :--- | :--- | :--- | :--- |
 | 현대차 H-mobility | 현대자동차 채용홈페이지 | [바로가기](https://h-mobility-class.com/) | - |
 | 한국해양공학회 | 한국해양공학회지 | [바로가기](http://www.ksoe.or.kr//theme/ksoe/html/ksoe_publication.php) | - |
+| 한국해양공학회 | [관련소식] [공고] 가덕도신공항건설공단 품질검수단 모집 | [바로가기](http://www.ksoe.or.kr/bbs/board.php?bo_table=notice01&wr_id=665) | - |
 | 한국해양공학회 | [관련소식] [해양수산과학기술진흥원] 제4회 해양수산 과학기술 혁신포럼 개최 안내 | [바로가기](http://www.ksoe.or.kr/bbs/board.php?bo_table=notice01&wr_id=664) | - |
 | 한국해양공학회 | [관련소식] [자료] 선박해양플랜트연구소(KEC) 발간 "첨단 해양모빌리티 동향 정보지(2026년 11월호)" | [바로가기](http://www.ksoe.or.kr/bbs/board.php?bo_table=notice01&wr_id=662) | - |
 | 한국해양공학회 | [관련소식] 2026년도 해양수산 학술성과 창출 지원사업 공고 | [바로가기](http://www.ksoe.or.kr/bbs/board.php?bo_table=notice01&wr_id=659) | - |
 | 한국해양공학회 | [관련소식] [자료] 선박해양플랜트연구소(KEC) 발간 "첨단 해양모빌리티 동향 정보지(2026년 10월호)" | [바로가기](http://www.ksoe.or.kr/bbs/board.php?bo_table=notice01&wr_id=657) | - |
-| 한국해양공학회 | [학회소식] 한국해양공학회 창립 40주년 기념 2026년도 추계학술대회 우수논문발표상(정회원, 학생회원) 수상자 발표 | [바로가기](http://www.ksoe.or.kr/bbs/board.php?bo_table=notice&wr_id=956) | - |
 | 한국해양공학회 | 한국해양공학회 창립 40주년 기념 2026년도 추계학술대회 우수논문발표상(정회원, 학생회원) 수상자 발표 | [바로가기](http://www.ksoe.or.kr/bbs/board.php?bo_table=notice&wr_id=956) | - |
 | 한국해양공학회 | 한국해양공학회지 40권 5호(2026년 10월) 발행 | [바로가기](http://www.ksoe.or.kr/bbs/board.php?bo_table=notice&wr_id=955) | - |
 | 한국해양공학회 | 한국해양공학회 창립 40주년 기념 2026년도 추계학술대회 전체일정표 (v.9) + 프로그램북 | [바로가기](http://www.ksoe.or.kr/bbs/board.php?bo_table=notice&wr_id=954) | - |
 | 한국해양공학회 | 2026년도 해양공학 CAE 경진대회 수상팀 발표 | [바로가기](http://www.ksoe.or.kr/bbs/board.php?bo_table=notice&wr_id=953) | - |
 | 한국해양공학회 | 한국해양공학회지 40권 4호(2026년 8월) 발행 | [바로가기](http://www.ksoe.or.kr/bbs/board.php?bo_table=notice&wr_id=951) | - |
 | 한국해양공학회 | 2026년 해양공학 CAE 경진대회 본선 진출팀 및 본선 경연 안내 | [바로가기](http://www.ksoe.or.kr/bbs/board.php?bo_table=notice&wr_id=950) | - |
+| 한국해양공학회 | [공고] 가덕도신공항건설공단 품질검수단 모집 | [바로가기](http://www.ksoe.or.kr/bbs/board.php?bo_table=notice01&wr_id=665) | - |
 | 한국해양공학회 | [해양수산과학기술진흥원] 제4회 해양수산 과학기술 혁신포럼 개최 안내 | [바로가기](http://www.ksoe.or.kr/bbs/board.php?bo_table=notice01&wr_id=664) | - |
 | 한국해양공학회 | [자료] 선박해양플랜트연구소(KEC) 발간 "첨단 해양모빌리티 동향 정보지(2026년 11월호)" | [바로가기](http://www.ksoe.or.kr/bbs/board.php?bo_table=notice01&wr_id=662) | - |
 | 한국해양공학회 | 2026년도 해양수산 학술성과 창출 지원사업 공고 | [바로가기](http://www.ksoe.or.kr/bbs/board.php?bo_table=notice01&wr_id=659) | - |
